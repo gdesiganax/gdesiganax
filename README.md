@@ -36,8 +36,7 @@ I'm a full-stack developer who enjoys building products from the ground up. From
 
 <a href="mailto:afeexco223@yahoo.com">GET IN TOUCH</a>
 
-<br/><br/>
-
+<br/>
 <sub>© Lukmon Afeez · Software Engineer · Nigeria</sub>
 
 </div>
