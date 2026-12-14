@@ -1,26 +1,3 @@
-<div align="center">
-
-# LUKMON AFEEZ
-
-### FULL-STACK SOFTWARE ENGINEER
-
-**I turn ideas into functional software.**
-
-Building web applications, SaaS products, business platforms and AI-powered solutions.
-
-<br/>
-
-<a href="https://portfolio-zg6f.onrender.com/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit_My_Work-black?style=for-the-badge" />
-</a>
-<a href="https://www.linkedin.com/in/lukmon/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</div>
-
----
-
 ### ABOUT
 
 I'm a full-stack developer who enjoys building products from the ground up. From backend architecture and database design to frontend interfaces and API integrations, I work across the stack to bring ideas to life.
