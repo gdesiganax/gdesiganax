@@ -20,14 +20,6 @@ I'm a full-stack developer who enjoys building products from the ground up. From
 <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" />
 </p>
 
-### SELECTED WORK
-
-| PROJECT | WHAT IT DOES |
-|:--|:--|
-| [ReviewPulse](https://reviewpulse.io/) | Business reputation and review management platform with AI integration. |
-| [TravelPayy](https://travelpayy.com/) | Peer-to-peer delivery marketplace connecting senders and travellers. |
-| [My Portfolio](https://portfolio-zg6f.onrender.com/) | More about my work, experience and projects. |
-
 ---
 
 <div align="center">
